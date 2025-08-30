@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorry 💔</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .heart {
+      color: #e63946;
+      font-size: 20vw;
+      animation: heartbeat 1s infinite;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    @keyframes heartbeat {
+      0%   { transform: scale(1); }
+      25%  { transform: scale(1.3); }
+      40%  { transform: scale(1); }
+      60%  { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+
+    h1 {
+      margin-top: 20px;
+      font-size: 8vw;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 4.5vw;
+      color: #fff;
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+
+    .hidden-message {
+      display: none;
+      margin-top: 20px;
+      font-size: 5vw;
+      color: #ffe600;
+      font-weight: bold;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="heart" onclick="showMessage()">❤️</div>
+  <h1>I'm Sorry</h1>
+  <p>I didn’t mean to hurt you...<br>Please forgive me 🙏💖</p>
+  <div id="secret" class="hidden-message">💖 I Love You Forever 💖</div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("secret").style.display = "block";
+    }
+  </script>
+</body>
+</html>
